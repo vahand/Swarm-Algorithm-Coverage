@@ -1,5 +1,7 @@
 # Swarm Algorithm – Coverage Simulation 🚗🐝
 
+![Swarm Demo](docs/demo.gif)
+
 ## 📌 Overview
 
 This project implements a **Swarm Algorithm** based on flocking behavior (Boids model) to simulate a group of autonomous vehicles exploring and covering a 2D environment.
